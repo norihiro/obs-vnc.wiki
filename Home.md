@@ -18,6 +18,7 @@ Compared to other protocol such as NDI, VNC has such benefits.
   - [ ] configurations such as user-name.
   - [ ] interactive (mouse and keyboard)
 - External or new features
+  - [ ] setup guide
   - [ ] VNC camera on iPhone
   - [ ] interactive mouse/keyboard input through obs-websocket
   - [ ] VNC output on OBS Studio
