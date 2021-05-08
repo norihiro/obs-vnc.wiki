@@ -11,14 +11,3 @@ Compared to other protocol such as NDI, VNC has such benefits.
   - Latency is not stable. The frame will be displayed as it arrives to the viewer. There could be a jitter.
   - Audio is not supported in VNC.
 
-# Future plans to implement
-- Further options for VNC Source
-  - [x] color depth
-  - [ ] hide cursor
-  - [ ] configurations such as user-name.
-  - [ ] interactive (mouse and keyboard)
-- External or new features
-  - [ ] setup guide
-  - [ ] VNC camera on iPhone
-  - [ ] interactive mouse/keyboard input through obs-websocket
-  - [ ] VNC output on OBS Studio
