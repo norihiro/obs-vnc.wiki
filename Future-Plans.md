@@ -4,7 +4,7 @@ These are what I'm thinking to implement in near future.
 - [x] color depth
 - [ ] hide cursor
 - [ ] configurations such as user-name.
-- [ ] interactive (mouse and keyboard)
+- [x] interactive (mouse and keyboard)
 
 # External or new features
 - [ ] setup guide
