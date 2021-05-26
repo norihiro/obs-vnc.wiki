@@ -8,6 +8,7 @@ Compared to other protocol such as NDI, VNC has such benefits.
   - Lightweight in terms of CPU usage on both server and client side.
   - MacOS has built-in VNC Server.
   - Small traffic for static contents such as text and images.
+  - Built-in interaction to control mouse and keyboard.
   - No accumulated lags, just rendering when the new frame arrives.
 - Cons
   - Audio is not supported in VNC.
